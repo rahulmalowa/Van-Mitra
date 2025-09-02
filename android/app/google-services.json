@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "533795828341",
+    "firebase_url": "https://fooddeliveryapp-cf8ef-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "fooddeliveryapp-cf8ef",
+    "storage_bucket": "fooddeliveryapp-cf8ef.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:533795828341:android:28b7215ed791c1108a3e3c",
+        "android_client_info": {
+          "package_name": "com.example.forest_watch"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6d6Jxi9yC9Nt01KywUtLgfM5FKEuNjVI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:533795828341:android:618ec033476469d78a3e3c",
+        "android_client_info": {
+          "package_name": "com.example.quickfood"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6d6Jxi9yC9Nt01KywUtLgfM5FKEuNjVI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
